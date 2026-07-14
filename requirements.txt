@@ -1,0 +1,12 @@
+langchain>=0.2.10
+langchain-core>=0.2.20
+langchain-community>=0.2.10
+langchain-openai>=0.1.17
+langchain-chroma>=0.1.2
+chromadb>=0.5.3
+pypdf>=4.2.0
+gradio>=4.31.0
+python-dotenv>=1.0.1
+langchain-google-genai>=1.0.0
+docx2txt>=0.8
+langchain-groq>=0.1.6

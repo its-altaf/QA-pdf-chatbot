@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Local databases and user uploads
+chroma_db/
+test_chroma_db/
+test_close_db/
+uploaded_pdfs/
+
+# Gradio cache/logs
+.gradio/
+gradio_cached_examples/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Scratch directory
+scratch/
