@@ -1,4 +1,12 @@
 import os
+import sys
+
+# Add custom directories to system path for imports
+current_dir = os.path.dirname(os.path.abspath(__file__))
+sys.path.append(os.path.join(current_dir, "AI QA Logic"))
+sys.path.append(os.path.join(current_dir, "Configuration loader"))
+sys.path.append(os.path.join(current_dir, "PDF processing script"))
+
 import gradio as gr
 from langchain_core.messages import HumanMessage, AIMessage
 
